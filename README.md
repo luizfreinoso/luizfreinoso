@@ -160,6 +160,9 @@ e controle de sistemas robóticos.
 <a href="https://github.com/luizfreinoso">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+<a href="https://busca-cv-lattes.cnpq.br/curriculo/5476483807420402">
+<img src="https://img.shields.io/badge/Currículo_Lattes-005F99?style=for-the-badge&logo=academia&logoColor=white"/>
+</a>
 
 <br><br>
 <i>Technology, science, education and innovation.</i>

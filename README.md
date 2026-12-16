@@ -1,16 +1,171 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**luizfreinoso/luizfreinoso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00C9FF&height=220&section=header&text=Luiz%20Fernando%20Reinoso&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Professor%20%7C%20Researcher%20%7C%20Developer&descAlignY=60&descSize=18"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Software+Development;Embedded+Systems+%26+IoT;Mobile+Robotics;Research+%26+Innovation;Digital+Agriculture" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=luizfreinoso&color=0891b2&style=for-the-badge)
+![GitHub followers](https://img.shields.io/github/followers/luizfreinoso?style=for-the-badge&color=0891b2)
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim | About me
+
+Sou professor federal, mestre, doutorando e desenvolvedor
+de tecnologias aplicadas à educação, pesquisa, extensão
+e inovação.
+
+Tenho interesse no desenvolvimento de soluções que
+integram software, hardware e sistemas inteligentes,
+buscando solucionar problemas reais e contribuir para
+o desenvolvimento científico e tecnológico.
+
+> Connecting technology, education and research
+> to solve real-world problems.
+
+---
+
+## 🔬 Áreas de atuação | Research & Development
+
+<div align="center">
+
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-005F99?style=for-the-badge)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-005F99?style=for-the-badge)
+![IoT](https://img.shields.io/badge/Internet_of_Things-005F99?style=for-the-badge)
+![Robotics](https://img.shields.io/badge/Mobile_Robotics-005F99?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation_and_Control-005F99?style=for-the-badge)
+![Digital Agriculture](https://img.shields.io/badge/Digital_Agriculture-005F99?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/Hardware_Development-005F99?style=for-the-badge)
+![Education](https://img.shields.io/badge/Educational_Technology-005F99?style=for-the-badge)
+
+</div>
+
+---
+
+## 🚀 Projetos em destaque | Featured Projects
+
+### 🦷 DentinhoIFES
+
+![Status](https://img.shields.io/badge/Status-Em_atividade-2EA043?style=flat-square)
+
+Sistema de apoio às atividades odontológicas,
+contribuindo para a organização e a gestão dos
+processos do setor.
+
+### 🌱 ViveirinhoST
+
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-E3B341?style=flat-square)
+
+Plataforma de gerenciamento e agendamento de
+atividades de ensino, pesquisa e extensão,
+desenvolvida para auxiliar na organização
+das atividades do setor de viveiro.
+
+### 🌳 SAFVirtual
+
+![Status](https://img.shields.io/badge/Reconhecimento-Projeto_premiado-D4AF37?style=flat-square)
+
+Aplicativo voltado ao gerenciamento de sistemas
+agroflorestais, integrando tecnologia e
+produção agrícola sustentável.
+
+### 🤖 Lola IDE
+
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-E3B341?style=flat-square)
+
+Ambiente de desenvolvimento integrado voltado
+à programação de robôs móveis e educacionais,
+explorando sensores, atuadores, navegação
+e controle de sistemas robóticos.
+
+---
+
+## 🛠️ Tecnologias | Tech Stack
+
+<div align="center">
+
+### Linguagens de programação
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,cs,dart,js,html,css&perline=9" />
+
+### Desenvolvimento de software
+
+<img src="https://skillicons.dev/icons?i=flutter,git,github,vscode,visualstudio,sqlite&perline=9" />
+
+### Sistemas embarcados e prototipagem
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=9" />
+
+<br><br>
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![Electronics](https://img.shields.io/badge/Electronics-005F99?style=for-the-badge)
+![3D Printing](https://img.shields.io/badge/3D_Printing-005F99?style=for-the-badge)
+
+### Desenvolvimento de jogos
+
+<img src="https://skillicons.dev/icons?i=unreal,unity,blender&perline=9" />
+
+</div>
+
+---
+
+## 🏆 Pesquisa, desenvolvimento e inovação
+
+- Desenvolvimento de soluções tecnológicas aplicadas
+  à educação, pesquisa e extensão.
+- Reconhecimento pelo desenvolvimento do SAFVirtual.
+- Pesquisa em sistemas embarcados reconfiguráveis.
+- Desenvolvimento de tecnologias para agricultura digital.
+- Desenvolvimento de ferramentas para robótica educacional.
+- Prototipagem eletrônica e integração entre hardware
+  e software.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=luizfreinoso&show_icons=true&theme=github_dark&hide_border=true&title_color=00C9FF&icon_color=00C9FF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizfreinoso&layout=compact&theme=github_dark&hide_border=true&title_color=00C9FF"/>
+
+<br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=luizfreinoso&theme=github-dark-blue&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=luizfreinoso&bg_color=0D1117&color=00C9FF&line=00C9FF&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 🌎 Connect with me
+
+<div align="center">
+
+<a href="https://github.com/luizfreinoso">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+<i>Technology, science, education and innovation.</i>
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F99,100:00C9FF&height=120&section=footer"/>
+
+</div>
